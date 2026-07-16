@@ -1,0 +1,14 @@
+mini project
+
+<div class="card">
+<image src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Mercedes-Benz_W223_IMG_6662.jpg" alt="Mercedes-Benz">
+<div class="content">
+<h2>Mercedes-Benz</h2>
+<p>
+Mercedes-Benz is globally recognized for comfort, innovation, luxury,
+and safety. Models like the S-Class, GLE, G-Class, and AMG lineup are
+symbols of automotive excellence.
+</p>
+</div>
+</div>
+
